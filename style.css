@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+   }
+
+   body {
+    font-family: 'poppins', sans-serif;
+    background-color: #040100;
+   }
+
+   img {
+    max-width: 100%;
+   }
+
+.container {
+     max-width: 1200px;
+     margin: 0 auto;
+   }
+
+   .header {
+    display: flex;
+    align-items: center;
+    min-height: 80vh;
+    padding: 150px 0 0 0;
+   }
+
+   .menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   }
+
+   .logo {
+    color: #e22717;
+    text-transform: uppercase;
+    font-size: 30px;
+    font-weight: 800;
+    font-family: bebas neue, sans-serif;
+   }
+
+.menu .navbar ul li {
+    position: relative;
+    float: left;
+    margin-right: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu.navbar ul li a {
+    font-size: 18px;
+    padding: 20px;
+    color: #ffffff;
+    display: block;
+    font-weight: 600;
+}
+
+.menu .navbar ul li a:hover {
+        color: #e22717;
+}
+
+#menu {
+    display: none;
+}
+
+.menu-icono {
+    width: 25px;
+}
+
+.menu label {
+    cursor: pointer;
+    display: none;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.header-txt {
+    flex-basis: 50%;
+}
+
+.header-txt h1 {
+    font-size: 100px;
+    line-height: 1;
+    font-family: bebas neue, sans-serif;
+    color: #fff;
+    margin-bottom: 25%;
+}
+
+p {
+    color: #d0d0d0;
+    font-size: 17px;
+    margin-top: 35px;
+}
+
+.btn-1 {
+    display: inline-block;
+    padding: 13px 35px;
+    background-color: #e22717;
+    color: #fff;
+    text-transform: uppercase;
+    font-size:  15px;
+    border-radius: 25px;
+}
+
+.btn-1:hover {
+    background-color: #fff;
+    color: black;
+}
+
+.header-img {
+    text-align: right;
+    flex-basis: 50%;
+}
+
+.header-img img {
+    width: 850px;
+}
